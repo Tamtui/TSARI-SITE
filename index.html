@@ -290,10 +290,6 @@ footer.pied .bas { border-top:1px solid #ffffff14; margin-top:34px; padding-top:
 .etiquettes { display:flex; gap:8px; flex-wrap:wrap; } .etiquettes span { border:1px solid #ffffff3a; border-radius:999px; padding:6px 14px; font-size:14px; font-weight:600; }
 .vedette .prix { background:#fff; color:var(--vertN); border-radius:22px; padding:28px; text-align:center; }
 .vedette .prix small { color:var(--doux); display:block; } .vedette .prix b { display:block; font-family:"Playfair Display",Georgia,serif; font-size:40px; font-weight:600; margin:4px 0; }
-.vedette.sanaa { margin:24px 0 0; background:radial-gradient(circle at 92% 12%, #fb8d1a33 0 180px, transparent 181px), linear-gradient(140deg,#0b2f4f,#0180cb); }
-.vedette.sanaa .surtitre { color:#ffc27a; } .vedette.sanaa .prix { color:#0b2f4f; }
-.vedette.sanaa .btnSanaa { display:inline-block; margin-top:14px; background:#fb8d1a; color:#fff; font-weight:700; border-radius:999px; padding:12px 22px; text-decoration:none; }
-.vedette.sanaa .btnSanaa:hover { background:#e27a0c; }
 .logiciels { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
 .logiciel { background:#fff; border:1px solid var(--vertB); border-radius:22px; padding:28px 24px; position:relative; overflow:hidden; }
 .logiciel::before { content:""; position:absolute; left:0; right:0; top:0; height:4px; background:var(--c); }
@@ -410,12 +406,6 @@ h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
 .carteP.orange { background:#f6e3c8; color:#3b2408; } .carteP.orange .cpNum { color:#b8620a; } .carteP.orange .cpNum svg { background:#d97c10; color:#fff; }
 .carteP.sable { background:#fff; color:#2e1c15; } .carteP.sable .cpNum { color:#6b4331; } .carteP.sable .cpNum svg { background:#6b4331; color:#fff; }
 .carteP.bleu { background:#155e86; color:#fff; } .carteP.bleu .cpNum { color:#bfe3f7; }
-.carteP.sanaa { background:radial-gradient(circle at 92% 10%, #fb8d1a40 0 170px, transparent 171px), linear-gradient(140deg,#0b2f4f,#0180cb); color:#fff; } .carteP.sanaa .cpNum { color:#ffc27a; } .carteP.sanaa .cpNum svg { background:#fb8d1a; color:#fff; }
-.saVisuel { background:#ffffff14; border:1px solid #ffffff2e; border-radius:22px; padding:30px; display:grid; gap:18px; }
-.saPuces { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.saPuces span { display:flex; gap:10px; align-items:center; background:#fff; color:#0b2f4f; font-weight:700; font-size:15px; padding:14px 16px; border-radius:14px; }
-.saPuces svg { color:#fb8d1a; flex:none; }
-.saVisuel small { font-weight:700; letter-spacing:.08em; color:#ffc27a; text-transform:uppercase; font-size:12.5px; }
 .carteP.vertclair { background:#d9ecd6; color:#0d3b22; } .carteP.vertclair .cpNum { color:#0d6538; } .carteP.vertclair .cpNum svg { background:#0d6538; color:#fff; }
 .profils { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
 .profil { background:#fff; border-radius:24px; padding:26px; display:flex; flex-direction:column; gap:8px; box-shadow:0 10px 30px #2020200d; }
@@ -435,7 +425,6 @@ h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
 @media (max-width:900px) {
   .carteP { grid-template-columns:1fr; padding:26px 22px; gap:16px; min-height:0; top:calc(80px + var(--i) * 10px); border-radius:26px; }
   .carteP ul { display:none; }
-  .saVisuel { padding:16px; } .saPuces span { font-size:13px; padding:10px 12px; }
   .carteP h3 { margin:10px 0 8px; }
   .carteP p { margin-bottom:12px; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
   .carteP img { max-height:min(220px, 28svh); object-fit:cover; object-position:top left; }
@@ -921,120 +910,6 @@ h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
 </svg></span></span></div>
     <img src="assets/ecrans/produit-maraichage.jpg" alt="TSARI MARAÎCHAGE" loading="lazy" width="1360" height="850">
   </a>
-<a class="carteP sanaa" id="sanaa" style="--i:5" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="sanaa-telecharger" data-umami-event-langue="fr">
-    <div><span class="cpNum"><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7" />
-  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
-  <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4" />
-  <path d="M2 7h20" />
-  <path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7" />
-</svg>06 · Nouveau · Commerce et entreprises</span><h3>TSARI SANA'A</h3><p>Le logiciel pour créer et gérer votre entreprise : boutique, commerce, atelier ou PME. Caisse et ventes, stocks, clients et fournisseurs, factures, dépenses et comptabilité, rapports. Avec une application Android légère pour vendre et noter depuis le téléphone.</p>
-      <span class="cpLien">Télécharger <span><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg></span></span></div>
-    <div class="saVisuel"><div class="saPuces"><span><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2.4"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 6 9 17l-5-5" />
-</svg>Ventes et caisse</span><span><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2.4"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 6 9 17l-5-5" />
-</svg>Stocks</span><span><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2.4"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 6 9 17l-5-5" />
-</svg>Clients</span><span><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2.4"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 6 9 17l-5-5" />
-</svg>Factures</span><span><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2.4"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 6 9 17l-5-5" />
-</svg>Comptabilité</span><span><svg
-  aria-hidden="true"
-  xmlns="http://www.w3.org/2000/svg"
-  width="18"
-  height="18"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2.4"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 6 9 17l-5-5" />
-</svg>Application Android</span></div><small>Windows · Mac · Android</small></div>
-  </a>
   </div>
 </div></section>
 
@@ -1317,9 +1192,9 @@ h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
 
 <section class="bloc" id="faq"><div class="conteneur">
   <div class="entete centre"><span class="surtitre">Questions fréquentes</span><h2>Tout ce que vous voulez savoir</h2></div>
-  <div class="faq"><details><summary>Qu'est-ce que TSARI ?</summary><p>Une gamme de 6 logiciels : 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE) et TSARI SANA'A pour le commerce et les entreprises. Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports.</p></details><details><summary>Faut-il Internet ?</summary><p>Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour.</p></details><details><summary>Sur quels appareils ?</summary><p>Sur un ordinateur Windows ou Mac.</p></details><details><summary>En quelles langues ?</summary><p>Français, anglais et haoussa. Chaque utilisateur choisit sa langue.</p></details><details><summary>Combien ça coûte ?</summary><p>Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement.</p></details><details><summary>Puis-je essayer avant d'acheter ?</summary><p>Oui : Un mois d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible.</p></details><details><summary>Où sont mes données ?</summary><p>Sur votre ordinateur, pas sur Internet. Le logiciel sauvegarde vos données toutes les 5 minutes et les copie automatiquement sur une clé USB ou dans Google Drive, OneDrive ou iCloud : en cas de vol ou d'incendie, rien n'est perdu.</p></details><details><summary>Et si je change d'ordinateur ?</summary><p>Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites.</p></details><details><summary>Qui installe et forme mes équipes ?</summary><p>TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes.</p></details><details><summary>Travaillez-vous au Nigeria et ailleurs ?</summary><p>Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest.</p></details></div>
+  <div class="faq"><details><summary>Qu'est-ce que TSARI ?</summary><p>Une gamme de 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE). Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports.</p></details><details><summary>Faut-il Internet ?</summary><p>Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour.</p></details><details><summary>Sur quels appareils ?</summary><p>Sur un ordinateur Windows ou Mac.</p></details><details><summary>En quelles langues ?</summary><p>Français, anglais et haoussa. Chaque utilisateur choisit sa langue.</p></details><details><summary>Combien ça coûte ?</summary><p>Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement.</p></details><details><summary>Puis-je essayer avant d'acheter ?</summary><p>Oui : Un mois d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible.</p></details><details><summary>Où sont mes données ?</summary><p>Sur votre ordinateur, pas sur Internet. Le logiciel sauvegarde vos données toutes les 5 minutes et les copie automatiquement sur une clé USB ou dans Google Drive, OneDrive ou iCloud : en cas de vol ou d'incendie, rien n'est perdu.</p></details><details><summary>Et si je change d'ordinateur ?</summary><p>Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites.</p></details><details><summary>Qui installe et forme mes équipes ?</summary><p>TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes.</p></details><details><summary>Travaillez-vous au Nigeria et ailleurs ?</summary><p>Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest.</p></details></div>
 </div></section>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce que TSARI ?","acceptedAnswer":{"@type":"Answer","text":"Une gamme de 6 logiciels : 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE) et TSARI SANA'A pour le commerce et les entreprises. Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports."}},{"@type":"Question","name":"Faut-il Internet ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour."}},{"@type":"Question","name":"Sur quels appareils ?","acceptedAnswer":{"@type":"Answer","text":"Sur un ordinateur Windows ou Mac."}},{"@type":"Question","name":"En quelles langues ?","acceptedAnswer":{"@type":"Answer","text":"Français, anglais et haoussa. Chaque utilisateur choisit sa langue."}},{"@type":"Question","name":"Combien ça coûte ?","acceptedAnswer":{"@type":"Answer","text":"Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement."}},{"@type":"Question","name":"Puis-je essayer avant d'acheter ?","acceptedAnswer":{"@type":"Answer","text":"Oui : Un mois d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible."}},{"@type":"Question","name":"Où sont mes données ?","acceptedAnswer":{"@type":"Answer","text":"Sur votre ordinateur, pas sur Internet. Le logiciel sauvegarde vos données toutes les 5 minutes et les copie automatiquement sur une clé USB ou dans Google Drive, OneDrive ou iCloud : en cas de vol ou d'incendie, rien n'est perdu."}},{"@type":"Question","name":"Et si je change d'ordinateur ?","acceptedAnswer":{"@type":"Answer","text":"Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites."}},{"@type":"Question","name":"Qui installe et forme mes équipes ?","acceptedAnswer":{"@type":"Answer","text":"TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes."}},{"@type":"Question","name":"Travaillez-vous au Nigeria et ailleurs ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce que TSARI ?","acceptedAnswer":{"@type":"Answer","text":"Une gamme de 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE). Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports."}},{"@type":"Question","name":"Faut-il Internet ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour."}},{"@type":"Question","name":"Sur quels appareils ?","acceptedAnswer":{"@type":"Answer","text":"Sur un ordinateur Windows ou Mac."}},{"@type":"Question","name":"En quelles langues ?","acceptedAnswer":{"@type":"Answer","text":"Français, anglais et haoussa. Chaque utilisateur choisit sa langue."}},{"@type":"Question","name":"Combien ça coûte ?","acceptedAnswer":{"@type":"Answer","text":"Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement."}},{"@type":"Question","name":"Puis-je essayer avant d'acheter ?","acceptedAnswer":{"@type":"Answer","text":"Oui : Un mois d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible."}},{"@type":"Question","name":"Où sont mes données ?","acceptedAnswer":{"@type":"Answer","text":"Sur votre ordinateur, pas sur Internet. Le logiciel sauvegarde vos données toutes les 5 minutes et les copie automatiquement sur une clé USB ou dans Google Drive, OneDrive ou iCloud : en cas de vol ou d'incendie, rien n'est perdu."}},{"@type":"Question","name":"Et si je change d'ordinateur ?","acceptedAnswer":{"@type":"Answer","text":"Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites."}},{"@type":"Question","name":"Qui installe et forme mes équipes ?","acceptedAnswer":{"@type":"Answer","text":"TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes."}},{"@type":"Question","name":"Travaillez-vous au Nigeria et ailleurs ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest."}}]}</script>
 
 <section class="bloc fondCreme" id="revendeurs"><div class="conteneur revendeurs">
   <div><span class="surtitre">Devenir revendeur</span><h2>Vendez TSARI dans votre région</h2><p>Informaticiens, conseillers agricoles, vétérinaires, boutiques, jeunes diplômés : rejoignez le réseau TSARI au Niger, au Nigeria et en Afrique de l'Ouest.</p>
@@ -1345,7 +1220,7 @@ h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
 <footer class="pied"><div class="conteneur">
   <div class="grille">
     <div><img src="assets/logo-tsari.png" alt="TSARI" width="137" height="40" style="height:40px;width:auto;background:#fff;border-radius:8px;padding:6px 10px"><p>L'ordre dans les champs, la clarté dans les comptes. Logiciels édités par TAMTUI, Niamey (Niger).</p></div>
-    <div><b>Les logiciels TSARI</b><a href="#gamme">TSARI GWANI</a><a href="#gamme">TSARI AGRICULTURE · ÉLEVAGE · AQUACULTURE · MARAÎCHAGE</a><a href="#sanaa">TSARI SANA'A · Commerce et entreprises</a><a href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/">Téléchargements officiels</a><a href="#faq">Questions fréquentes</a><a href="#revendeurs">Devenir revendeur</a></div>
+    <div><b>Les logiciels TSARI</b><a href="#gamme">TSARI GWANI</a><a href="#gamme">TSARI AGRICULTURE · ÉLEVAGE · AQUACULTURE · MARAÎCHAGE</a><a href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/">Téléchargements officiels</a><a href="#faq">Questions fréquentes</a><a href="#revendeurs">Devenir revendeur</a></div>
     <div><b>Contact</b><a href="tel:+22782465440">+227 82 46 54 40</a><a href="tel:+22781355348">+227 81 35 53 48</a><a href="mailto:contact@gwanitsari.com">contact@gwanitsari.com</a><a href="#contact">Niamey, quartier Francophonie, Niger</a></div>
   </div>
   <div class="bas"><span>© 2026 TSARI · gwanitsari.com</span><span>Fait au Niger</span></div>
