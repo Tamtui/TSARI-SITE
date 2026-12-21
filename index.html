@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Les logiciels TSARI · Gestion des coopératives et exploitations, sans Internet</title>
-<meta name="description" content="Logiciels de gestion pour coopératives, unions, fermes, ONG et projets : membres, récoltes, stocks, ventes, finances, rapports. Windows et Mac, sans Internet, licence payée une seule fois. Essai gratuit 14 jours.">
+<title>TSARI · Logiciel de gestion de la production agricole : agriculture, élevage, pisciculture, maraîchage</title>
+<meta name="description" content="Pilotez toute votre production agricole, pastorale et piscicole dans un seul logiciel, même sans Internet. Pour producteurs, exploitations familiales, coopératives, entreprises, projets, ONG et institutions. Windows et Mac, payé une seule fois. Essai gratuit d'un mois.">
 <link rel="alternate" hreflang="fr" href="index.html">
 <link rel="alternate" hreflang="en" href="en/index.html">
 <link rel="alternate" hreflang="ha" href="ha/index.html">
-<meta property="og:title" content="Les logiciels TSARI · Gestion des coopératives et exploitations, sans Internet">
-<meta property="og:description" content="Logiciels de gestion pour coopératives, unions, fermes, ONG et projets : membres, récoltes, stocks, ventes, finances, rapports. Windows et Mac, sans Internet, licence payée une seule fois. Essai gratuit 14 jours.">
+<meta property="og:title" content="TSARI · Logiciel de gestion de la production agricole : agriculture, élevage, pisciculture, maraîchage">
+<meta property="og:description" content="Pilotez toute votre production agricole, pastorale et piscicole dans un seul logiciel, même sans Internet. Pour producteurs, exploitations familiales, coopératives, entreprises, projets, ONG et institutions. Windows et Mac, payé une seule fois. Essai gratuit d'un mois.">
 <meta property="og:image" content="https://gwanitsari.com/assets/og-tsari.png">
 <link rel="canonical" href="https://gwanitsari.com/">
 <meta name="theme-color" content="#0a4528">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 
 /* Démo animée (en-tête) */
@@ -377,6 +377,75 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 }
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c5e464d4-0178-4b07-b062-bbfcd5ac9f43"></script>
+<style>
+/* ===== Refonte décembre 2026 : modèle « cartes empilées » ===== */
+:root { --fond:#f4f2ec; --encre:#14241b; }
+body { background:var(--fond); }
+h1, h2, h3, .h1 { font-family:"Plus Jakarta Sans", Inter, sans-serif !important; letter-spacing:-.025em; }
+h2 { font-weight:800 !important; }
+h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
+.heroN { padding:72px 0 40px; text-align:center; }
+.heroN .surtitre { justify-content:center; }
+.heroN h1 { font-size:clamp(44px,7.4vw,96px); line-height:.98; font-weight:800; margin:18px auto 22px; max-width:15ch; color:var(--encre); }
+.heroN .chapeau { max-width:720px; margin:0 auto; font-size:clamp(17px,1.6vw,20px); color:#4b574f; }
+.heroN .actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:30px; }
+.heroN .actions .btn { margin-top:0; }
+.pastilles { display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:center; margin-top:26px; font-size:14px; font-weight:600; color:#3d4a42; }
+.pastilles span { display:inline-flex; align-items:center; gap:7px; } .pastilles svg { color:var(--vert); }
+.heroVisuel { max-width:1040px; margin:46px auto 0; padding:0 24px; text-align:left; }
+.blocN { padding:96px 0; } .blocN .entete { margin-bottom:48px; }
+.pile { display:flex; flex-direction:column; gap:28px; padding-bottom:24px; }
+.carteP { position:sticky; top:calc(96px + var(--i) * 18px); min-height:500px; border-radius:32px; display:grid; grid-template-columns:1fr 1.2fr; gap:44px; align-items:center; padding:52px; box-shadow:0 20px 60px #2020201a, 0 2px 0 #ffffff80 inset; overflow:hidden; text-decoration:none; color:inherit; }
+.carteP .cpNum { font-size:12.5px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; display:inline-flex; align-items:center; gap:10px; }
+.carteP .cpNum svg { width:30px; height:30px; padding:6px; border-radius:10px; background:#ffffff26; }
+.carteP h3 { font-size:clamp(30px,3.4vw,46px); font-weight:800; margin:16px 0 12px; line-height:1.02; }
+.carteP p { margin:0 0 18px; font-size:16px; opacity:.88; }
+.carteP ul { list-style:none; margin:0 0 24px; padding:0; display:grid; gap:9px; font-weight:600; font-size:15px; }
+.carteP li { display:flex; gap:10px; align-items:flex-start; } .carteP li svg { flex:none; margin-top:2px; }
+.carteP .cpLien { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:15px; }
+.carteP .cpLien span { width:38px; height:38px; border-radius:50%; display:grid; place-items:center; border:1.5px solid currentColor; transition:transform .2s; }
+.carteP:hover .cpLien span { transform:translateX(4px); }
+.carteP img { width:100%; height:auto; display:block; border-radius:18px; box-shadow:0 24px 50px #0000002e; border:1px solid #00000014; }
+.carteP.sombre { background:#0d4a2c; color:#fff; } .carteP.sombre .cpNum { color:#9fe0b6; }
+.carteP.orange { background:#f6e3c8; color:#3b2408; } .carteP.orange .cpNum { color:#b8620a; } .carteP.orange .cpNum svg { background:#d97c10; color:#fff; }
+.carteP.sable { background:#fff; color:#2e1c15; } .carteP.sable .cpNum { color:#6b4331; } .carteP.sable .cpNum svg { background:#6b4331; color:#fff; }
+.carteP.bleu { background:#155e86; color:#fff; } .carteP.bleu .cpNum { color:#bfe3f7; }
+.carteP.sanaa { background:radial-gradient(circle at 92% 10%, #fb8d1a40 0 170px, transparent 171px), linear-gradient(140deg,#0b2f4f,#0180cb); color:#fff; } .carteP.sanaa .cpNum { color:#ffc27a; } .carteP.sanaa .cpNum svg { background:#fb8d1a; color:#fff; }
+.saVisuel { background:#ffffff14; border:1px solid #ffffff2e; border-radius:22px; padding:30px; display:grid; gap:18px; }
+.saPuces { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.saPuces span { display:flex; gap:10px; align-items:center; background:#fff; color:#0b2f4f; font-weight:700; font-size:15px; padding:14px 16px; border-radius:14px; }
+.saPuces svg { color:#fb8d1a; flex:none; }
+.saVisuel small { font-weight:700; letter-spacing:.08em; color:#ffc27a; text-transform:uppercase; font-size:12.5px; }
+.carteP.vertclair { background:#d9ecd6; color:#0d3b22; } .carteP.vertclair .cpNum { color:#0d6538; } .carteP.vertclair .cpNum svg { background:#0d6538; color:#fff; }
+.profils { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.profil { background:#fff; border-radius:24px; padding:26px; display:flex; flex-direction:column; gap:8px; box-shadow:0 10px 30px #2020200d; }
+.profil svg { color:var(--vert); width:34px; height:34px; } .profil b { font-size:18px; color:var(--encre); } .profil span { color:#5b665f; font-size:15px; }
+.editionsN { margin-top:28px; background:#fff; border-radius:28px; padding:30px; box-shadow:0 10px 30px #2020200d; }
+.editionsN h3 { margin:0 0 18px; font-size:20px; }
+.echelleEd { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+.echelleEd div { border-radius:16px; padding:16px 14px; background:var(--vertC); }
+.echelleEd div:nth-child(n) b { display:block; font-size:14px; letter-spacing:.06em; color:var(--vertF); } .echelleEd small { display:block; color:#4b574f; font-size:13.5px; margin-top:4px; line-height:1.35; }
+.echelleEd div:nth-child(2) { background:#cfe7d6; } .echelleEd div:nth-child(3) { background:#a9d4b6; } .echelleEd div:nth-child(4) { background:#2f8a55; } .echelleEd div:nth-child(5) { background:#0d4a2c; }
+.echelleEd div:nth-child(4) b, .echelleEd div:nth-child(5) b, .echelleEd div:nth-child(4) small, .echelleEd div:nth-child(5) small { color:#fff; }
+.editionsN p { margin:16px 0 0; color:#4b574f; font-size:14.5px; }
+.pourquoiG { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.pq { background:#fff; border-radius:24px; padding:28px; min-height:210px; display:flex; flex-direction:column; gap:10px; box-shadow:0 10px 30px #2020200d; }
+.pq svg { width:34px; height:34px; color:var(--vert); } .pq b { font-size:19px; color:var(--encre); } .pq span { color:#5b665f; font-size:15px; }
+.pq.fort { background:#0d4a2c; } .pq.fort b, .pq.fort span { color:#fff; } .pq.fort svg { color:#9fe0b6; }
+@media (max-width:900px) {
+  .carteP { grid-template-columns:1fr; padding:26px 22px; gap:16px; min-height:0; top:calc(80px + var(--i) * 10px); border-radius:26px; }
+  .carteP ul { display:none; }
+  .saVisuel { padding:16px; } .saPuces span { font-size:13px; padding:10px 12px; }
+  .carteP h3 { margin:10px 0 8px; }
+  .carteP p { margin-bottom:12px; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+  .carteP img { max-height:min(220px, 28svh); object-fit:cover; object-position:top left; }
+  .heroN .surtitre::before { display:none; }
+  .profils, .pourquoiG { grid-template-columns:1fr 1fr; }
+  .echelleEd { grid-template-columns:1fr; }
+}
+@media (max-height:620px) { .carteP { position:relative; top:auto; margin-bottom:16px; } }
+@media (max-width:560px) { .profils, .pourquoiG { grid-template-columns:1fr; } .heroN { padding-top:48px; } .carteP p { font-size:15px; } }
+</style>
 </head>
 <body class="">
 <div class="tricolore"></div>
@@ -395,14 +464,66 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 </div></header>
 <main>
 
-<section class="heros"><div class="conteneur grille">
-  <div>
-    <span class="surtitre">TSARI · L'ordre dans les champs, la clarté dans les comptes.</span>
-    <h1><span>Organisez mieux.</span><span class="v">Produisez plus.</span><span class="c">Gagnez plus.</span></h1>
-    <p class="chapeau"><b>Même sans Internet.</b> Pour les coopératives, les unions, les fermes, les ONG, les projets et les services techniques : tout noter, tout suivre, tout compter, sur un ordinateur, même sans Internet.</p>
-    <div class="actions"><a class="btn sombre" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="telechargement-site"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Essayer gratuitement</a><a class="btn ligne" href="#demo">Démonstration gratuite</a></div>
+<section class="heroN"><div class="conteneur" style="display:block;height:auto">
+  <span class="surtitre">Logiciel de gestion de la production agricole</span>
+  <h1>Pilotez toute votre <em>production</em></h1>
+  <p class="chapeau">Agriculture, élevage, pisciculture et maraîchage dans un seul logiciel. <b>Seul ou à mille, une ferme ou cent : TSARI s'adapte à vous</b>, même sans Internet.</p>
+  <div class="actions"><a class="btn vert" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="telechargement-site">Essayer 1 mois gratuitement</a><a class="btn ligne" href="#demo" data-umami-event="demo-hero">Demander une démonstration</a></div>
+  <div class="pastilles"><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Sans Internet</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Français · English · Hausa</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Sauvegarde toutes les 5 minutes</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Payé une seule fois</span></div>
   </div>
-  <div class="visuel"><div class="demoAnim" data-demo>
+  <div class="heroVisuel"><div class="demoAnim" data-demo>
   <div class="dmOnglets" role="tablist"><button role="tab" data-i="0" class="actif" aria-selected="true">Élevage</button><button role="tab" data-i="1">Cultures</button><button role="tab" data-i="2">Aquaculture</button></div>
   <div class="dmFenetre"><div class="dmBarre"><i></i><i></i><i></i><span>TSARI GWANI</span></div>
     <img src="assets/ecrans/tableau-de-bord.jpg" alt="TSARI GWANI" width="1280" height="800">
@@ -414,43 +535,714 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
   const voir = n => { i = n; o.forEach((b, k) => { b.classList.toggle("actif", k === n); b.setAttribute("aria-selected", k === n); }); s.forEach((x, k) => { x.classList.remove("actif"); if (k === n) { void x.offsetWidth; x.classList.add("actif"); } }); };
   const suite = () => { clearInterval(t); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) t = setInterval(() => voir((i + 1) % s.length), 7000); };
   o.forEach((b, k) => b.addEventListener("click", () => { voir(k); suite(); })); suite(); })();</script></div>
+</section>
+
+<section class="bandeChiffres"><div class="conteneur"><div class="chiffresGrille"><div><b>5</b><span>logiciels, du champ au bassin</span></div><div><b>3</b><span>langues : français, anglais, haoussa</span></div><div><b>12</b><span>pays d'Afrique de l'Ouest et du Centre</span></div><div><b>0</b><span>connexion Internet nécessaire</span></div><div><b>1 mois</b><span>d'essai gratuit</span></div></div></div></section>
+
+<section class="blocN" id="gamme"><div class="conteneur" style="display:block;height:auto">
+  <div class="entete centre"><span class="surtitre">Nos logiciels</span><h2>À chaque production, <em>son outil TSARI</em></h2><p>Un logiciel pour tout gérer, ou un logiciel par métier : même base, mêmes réflexes.</p></div>
+  <div class="pile">
+  <a class="carteP sombre" style="--i:0" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="gwani">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+  <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+  <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+</svg>01 · Toutes vos activités</span><h3>TSARI GWANI</h3><p>Toutes vos activités dans un seul logiciel : un socle commun (producteurs, stocks, ventes, finances), les liens entre activités (le fumier nourrit les champs, l'eau des bassins irrigue les cultures…) et le bilan de chaque activité.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Agriculture, élevage, pisciculture et maraîchage</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Liens entre activités et rentabilité par secteur</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Vue nationale pour les grandes organisations</span></li></ul>
+      <span class="cpLien">Essayer gratuitement <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="assets/ecrans/produit-gwani.jpg" alt="TSARI GWANI" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP orange" style="--i:1" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="agriculture">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 22 16 8" />
+  <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" />
+  <path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" />
+  <path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" />
+  <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z" />
+  <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />
+  <path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />
+  <path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />
+</svg>02 · Agriculture</span><h3>TSARI AGRICULTURE</h3><p>Producteurs, exploitations, parcelles géolocalisées, cultures par campagne, récoltes, intrants, stocks, ventes et finances.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Campagnes et rendements à l'hectare</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Cartographie des champs</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Intrants, stocks et ventes</span></li></ul>
+      <span class="cpLien">Essayer gratuitement <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="assets/ecrans/produit-agriculture.jpg" alt="TSARI AGRICULTURE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP sable" style="--i:2" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="elevage">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12.5" cy="8.5" r="2.5" />
+  <path d="M12.5 2a6.5 6.5 0 0 0-6.22 4.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3A6.5 6.5 0 0 0 12.5 2Z" />
+  <path d="m18.5 6 2.19 4.5a6.48 6.48 0 0 1 .31 2 6.49 6.49 0 0 1-2.6 5.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5" />
+</svg>03 · Élevage</span><h3>TSARI ÉLEVAGE</h3><p>Éleveurs, troupeaux, santé et vaccinations, reproduction, pesées, alimentation, pâturages et production.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Fiche de chaque animal et généalogie</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Vaccins, traitements et rappels</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Reproduction, pesées et alimentation</span></li></ul>
+      <span class="cpLien">Essayer gratuitement <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="assets/ecrans/produit-elevage.jpg" alt="TSARI ÉLEVAGE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP bleu" style="--i:3" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="aquaculture">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" />
+  <path d="M18 12v.5" />
+  <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" />
+  <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" />
+  <path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" />
+  <path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" />
+</svg>04 · Pisciculture</span><h3>TSARI AQUACULTURE</h3><p>Bassins et cages, lots de poissons, qualité de l'eau, écloserie, croissance, alimentation et récoltes.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Lots, bassins et cages</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Qualité de l'eau et écloserie</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Croissance, rations et récoltes</span></li></ul>
+      <span class="cpLien">Essayer gratuitement <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="assets/ecrans/produit-aquaculture.jpg" alt="TSARI AQUACULTURE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP vertclair" style="--i:4" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="maraichage">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 20h10" />
+  <path d="M10 20c5.5-2.5.8-6.4 3-10" />
+  <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" />
+  <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
+</svg>05 · Maraîchage</span><h3>TSARI MARAÎCHAGE</h3><p>Parcelles et planches, semences et pépinière, protection, irrigation, fertilisation et récoltes successives.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Planches, pépinière et semences</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Irrigation et fertilisation</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Récoltes successives</span></li></ul>
+      <span class="cpLien">Essayer gratuitement <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="assets/ecrans/produit-maraichage.jpg" alt="TSARI MARAÎCHAGE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP sanaa" id="sanaa" style="--i:5" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="sanaa-telecharger" data-umami-event-langue="fr">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7" />
+  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+  <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4" />
+  <path d="M2 7h20" />
+  <path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7" />
+</svg>06 · Nouveau · Commerce et entreprises</span><h3>TSARI SANA'A</h3><p>Le logiciel pour créer et gérer votre entreprise : boutique, commerce, atelier ou PME. Caisse et ventes, stocks, clients et fournisseurs, factures, dépenses et comptabilité, rapports. Avec une application Android légère pour vendre et noter depuis le téléphone.</p>
+      <span class="cpLien">Télécharger <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <div class="saVisuel"><div class="saPuces"><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Ventes et caisse</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Stocks</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Clients</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Factures</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Comptabilité</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Application Android</span></div><small>Windows · Mac · Android</small></div>
+  </a>
+  </div>
 </div></section>
 
-<section class="bandeChiffres"><div class="conteneur"><div class="chiffresGrille"><div><b>5</b><span>logiciels, du champ au bassin</span></div><div><b>3</b><span>langues : français, anglais, haoussa</span></div><div><b>12</b><span>pays d'Afrique de l'Ouest et du Centre</span></div><div><b>0</b><span>connexion Internet nécessaire</span></div><div><b>14 j</b><span>d'essai gratuit</span></div></div></div></section>
-
-<section class="bloc vertT" id="gamme"><div class="conteneur">
-  <div class="vedette">
-    <div><span class="surtitre">Nouveau</span><h3>TSARI GWANI</h3><p>Toutes vos activités dans un seul logiciel : un socle commun (producteurs, stocks, ventes, finances), les liens entre activités (le fumier nourrit les champs, l'eau des bassins arrose le jardin…) et le bilan de chaque activité.</p>
-      <div class="etiquettes"><span>Cultures</span><span>Élevage</span><span>Aquaculture</span><span>Maraîchage</span></div></div>
-    <div class="prix"><small>Tarif</small><b>Sur devis</b><small>Adapté à votre structure</small></div>
-  </div>
-  <div class="logiciels"><div class="logiciel" style="--c:#2f7d32"><span class="act">Agriculture</span><h4>TSARI AGRICULTURE</h4><p>Producteurs, exploitations, parcelles géolocalisées, cultures par campagne, récoltes, intrants, stocks, ventes et finances.</p></div><div class="logiciel" style="--c:#8a5a14"><span class="act">Élevage</span><h4>TSARI ÉLEVAGE</h4><p>Éleveurs, troupeaux, santé et vaccinations, reproduction, pesées, alimentation, pâturages et production.</p></div><div class="logiciel" style="--c:#1f6fa8"><span class="act">Aquaculture</span><h4>TSARI AQUACULTURE</h4><p>Bassins et cages, lots de poissons, qualité de l'eau, écloserie, croissance, alimentation et récoltes.</p></div><div class="logiciel" style="--c:#c2561b"><span class="act">Maraîchage</span><h4>TSARI MARAÎCHAGE</h4><p>Parcelles et planches, semences et pépinière, protection, irrigation, fertilisation et récoltes successives.</p></div></div>
-<div class="vedette sanaa" id="sanaa">
-    <div><span class="surtitre">Nouveau · Commerce et entreprises</span><h3>TSARI SANA'A</h3><p>Le logiciel pour créer et gérer votre entreprise : boutique, commerce, atelier ou PME. Caisse et ventes, stocks, clients et fournisseurs, factures, dépenses et comptabilité, rapports. Avec une application Android légère pour vendre et noter depuis le téléphone.</p>
-      <div class="etiquettes"><span>Ventes et caisse</span><span>Stocks</span><span>Clients</span><span>Factures</span><span>Comptabilité</span><span>Application Android</span></div></div>
-    <div class="prix"><small>Tarif</small><b>Sur devis</b><small>Windows · Mac · Android</small><a class="btnSanaa" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="sanaa-telecharger" data-umami-event-langue="fr">Télécharger</a></div>
-  </div>
-  <div class="atouts"><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="12" y1="20" x2="12.01" y2="20"/><line x1="3" y1="3" x2="21" y2="21"/></svg><span><b>Sans Internet</b><span>Tout fonctionne hors connexion.</span></span></div><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M21 2l-9.6 9.6"/><path d="M15.5 7.5l3 3L22 7l-3-3"/></svg><span><b>Licence perpétuelle</b><span>Payée une fois, à vous pour toujours.</span></span></div><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><span><b>Mises à jour gratuites</b><span>Installées automatiquement.</span></span></div><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span><b>Rapports PDF</b><span>Prêts pour vos partenaires.</span></span></div></div>
+<section class="blocN" id="pour-qui"><div class="conteneur" style="display:block;height:auto">
+  <div class="entete centre"><span class="surtitre">Pour qui ?</span><h2>Seul ou à mille, <em>une ferme ou cent.</em></h2><p>TSARI s'adapte à votre taille. Chacun choisit son édition selon la taille de son activité et ses moyens, <b>jamais selon son statut</b> : un producteur qui gère cinquante exploitations peut prendre l'édition ENTERPRISE.</p></div>
+  <div class="profils"><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg><b>Producteur</b><span>Ses champs, ses animaux, son argent.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+</svg><b>Exploitation familiale</b><span>Chacun sait ce qui entre et ce qui sort.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+</svg><b>Coopérative et union</b><span>Membres, livraisons, stocks et SMS.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 11 11 .9a1 1 0 0 1 .8 1.1l-.665 4.158a1 1 0 0 1-.988.842H20" />
+  <path d="M16 18h-5" />
+  <path d="M18 5a1 1 0 0 0-1 1v5.573" />
+  <path d="M3 4h8.129a1 1 0 0 1 .99.863L13 11.246" />
+  <path d="M4 11V4" />
+  <path d="M7 15h.01" />
+  <path d="M8 10.1V4" />
+  <circle cx="18" cy="18" r="2" />
+  <circle cx="7" cy="15" r="5" />
+</svg><b>Entreprise agricole</b><span>Personnel, matériel, transformation.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" />
+</svg><b>Projets et ONG</b><span>Bénéficiaires, indicateurs, rapports aux bailleurs.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="3" x2="21" y1="22" y2="22" />
+  <line x1="6" x2="6" y1="18" y2="11" />
+  <line x1="10" x2="10" y1="18" y2="11" />
+  <line x1="14" x2="14" y1="18" y2="11" />
+  <line x1="18" x2="18" y1="18" y2="11" />
+  <polygon points="12 2 20 7 4 7" />
+</svg><b>Institutions</b><span>Données des territoires, vue nationale.</span></div></div>
+  <div class="editionsN"><h3>Cinq éditions, de la plus simple à la plus complète</h3><div class="echelleEd"><div><b>START</b><small>Démarrer simplement</small></div><div><b>GESTION</b><small>Stocks, ventes, finances, SMS</small></div><div><b>PRODUCTION</b><small>Personnel, matériel, transformation</small></div><div><b>INTELLIGENCE</b><small>Analyses et prévisions</small></div><div><b>ENTERPRISE</b><small>Grandes organisations, vue nationale</small></div></div><p>On passe à l'édition supérieure à tout moment, sans perdre ses données.</p></div>
 </div></section>
 
-<section class="bloc" id="piliers"><div class="conteneur">
-  <div class="entete centre"><span class="surtitre">3 étapes · 1 plateforme</span><h2>Organiser, suivre, vendre.</h2><p>Tout ce que fait une coopérative, une ferme ou un projet, au même endroit.</p></div>
-  <div class="piliers">
-    <div class="pilier">
-      <div class="plTexte"><span class="plNum">01</span><span class="plNom">Organiser</span><h3>Tous vos producteurs, champs, animaux et bassins au même endroit.</h3><p>Le registre des membres, les sites de production et la cartographie de vos parcelles, même au village sans réseau.</p>
-        <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Registre commun à toutes les activités</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Cartographie des champs et des pâturages</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Adapté à votre pays : monnaie, régions, saisons</span></li></ul></div>
-      <div class="plImage"><img src="assets/ecrans/carte-sig.jpg" alt="La cartographie de vos sites" loading="lazy" width="1280" height="800"></div>
-    </div>
-    <div class="pilier inverse">
-      <div class="plTexte"><span class="plNum">02</span><span class="plNom">Suivre</span><h3>Les alertes vous disent quoi faire, et quand.</h3><p>Vaccins, traitements, rations, stocks bas, échéances : TSARI calcule et vous prévient. Plus rien n'est oublié.</p>
-        <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Alertes et échéances automatiques</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Santé, croissance, récoltes suivies</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Conseiller TSARI : des conseils tirés de vos chiffres</span></li></ul></div>
-      <div class="plImage"><img src="assets/ecrans/sante-animale.jpg" alt="Le suivi de la santé animale" loading="lazy" width="1280" height="800"></div>
-    </div>
-    <div class="pilier">
-      <div class="plTexte"><span class="plNum">03</span><span class="plNom">Vendre</span><h3>Stocks, ventes et rapports prêts pour vos partenaires.</h3><p>Vous savez ce qu'il reste au magasin, ce que vous avez vendu et ce que rapporte chaque secteur. Le rapport sort en un clic.</p>
-        <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Stocks, ventes, devis et factures</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Rentabilité par secteur</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Rapports PDF et Excel pour les bailleurs</span></li></ul></div>
-      <div class="plImage"><img src="assets/ecrans/bilan-360.jpg" alt="La rentabilité par secteur" loading="lazy" width="1280" height="800"></div>
-    </div></div>
+<section class="blocN" id="pourquoi" style="padding-top:24px"><div class="conteneur" style="display:block;height:auto">
+  <div class="entete centre"><span class="surtitre">Nos engagements</span><h2>Pourquoi choisir <em>TSARI</em> ?</h2></div>
+  <div class="pourquoiG"><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20h.01" />
+  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+  <path d="M5 12.859a10 10 0 0 1 5.17-2.69" />
+  <path d="M19 12.859a10 10 0 0 0-2.007-1.523" />
+  <path d="M2 8.82a15 15 0 0 1 4.177-2.643" />
+  <path d="M22 8.82a15 15 0 0 0-11.288-3.764" />
+  <path d="m2 2 20 20" />
+</svg><b>Sans Internet</b><span>Au bureau, au village, au campement : tout fonctionne hors connexion.</span></div><div class="pq fort"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg><b>Vos données protégées</b><span>Sauvegarde toutes les 5 minutes, copie sur clé USB ou dans Google Drive, OneDrive, iCloud. Vol, incendie : rien n'est perdu.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+  <path d="M21 3v5h-5" />
+  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+  <path d="M8 16H3v5" />
+</svg><b>Mises à jour automatiques</b><span>Les nouveautés arrivent toutes seules, gratuitement.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+  <path d="m9 12 2 2 4-4" />
+</svg><b>Payé une seule fois</b><span>Licence à vie, sans abonnement.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><b>Trois langues</b><span>Français, anglais et haoussa : chacun choisit la sienne.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+  <path d="M13 8H7" />
+  <path d="M17 12H7" />
+</svg><b>SMS aux membres</b><span>Chaque membre reçoit son relevé, même sur un petit téléphone, sans Internet.</span></div></div>
 </div></section>
 
 <section class="bloc fondCreme" id="ecrans"><div class="conteneur">
@@ -498,7 +1290,7 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
     <thead><tr><th>Édition</th><th>Pour qui</th></tr></thead>
     <tbody><tr><td><b>START</b></td><td>Démarrer simplement</td></tr><tr><td><b>GESTION</b></td><td>Gérer au quotidien</td></tr><tr><td><b>PRODUCTION</b></td><td>Suivre toute la production</td></tr><tr><td><b>INTELLIGENCE</b></td><td>Analyser et prévoir</td></tr><tr><td><b>ENTERPRISE</b></td><td>Grandes organisations</td></tr></tbody>
   </table></div>
-  <div class="conditions"><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M21 2l-9.6 9.6"/><path d="M15.5 7.5l3 3L22 7l-3-3"/></svg><span>Licence à vie, payée une seule fois</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><span>Mises à jour gratuites, sans abonnement</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span>Essai gratuit de 14 jours</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Installation et formation sur place, si vous le souhaitez</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/></svg><span>Conditions adaptées pour les projets, les ONG et l'État</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg><span>Plusieurs ordinateurs : conditions avantageuses</span></div></div>
+  <div class="conditions"><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M21 2l-9.6 9.6"/><path d="M15.5 7.5l3 3L22 7l-3-3"/></svg><span>Licence à vie, payée une seule fois</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><span>Mises à jour gratuites, sans abonnement</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span>Essai gratuit d'un mois</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Installation et formation sur place, si vous le souhaitez</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/></svg><span>Conditions adaptées pour les projets, les ONG et l'État</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg><span>Plusieurs ordinateurs : conditions avantageuses</span></div></div>
   <div class="actions" style="justify-content:center;margin-top:28px"><a class="btn vert" href="mailto:contact@gwanitsari.com?subject=Demande%20de%20devis%20%E2%80%93%20logiciels%20TSARI"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Demander un devis</a><a class="btn clair" href="tel:+22782465440"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +227 82 46 54 40</a></div>
   <p class="note centre">Le devis est gratuit et sans engagement.</p>
 </div></section>
@@ -525,9 +1317,9 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 
 <section class="bloc" id="faq"><div class="conteneur">
   <div class="entete centre"><span class="surtitre">Questions fréquentes</span><h2>Tout ce que vous voulez savoir</h2></div>
-  <div class="faq"><details><summary>Qu'est-ce que TSARI ?</summary><p>Une gamme de 6 logiciels : 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE) et TSARI SANA'A pour le commerce et les entreprises. Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports.</p></details><details><summary>Faut-il Internet ?</summary><p>Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour.</p></details><details><summary>Sur quels appareils ?</summary><p>Sur un ordinateur Windows ou Mac.</p></details><details><summary>En quelles langues ?</summary><p>Français, anglais et haoussa. Chaque utilisateur choisit sa langue.</p></details><details><summary>Combien ça coûte ?</summary><p>Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement.</p></details><details><summary>Puis-je essayer avant d'acheter ?</summary><p>Oui : 14 jours d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible.</p></details><details><summary>Où sont mes données ?</summary><p>Sur votre ordinateur, pas sur Internet. Le logiciel fait une sauvegarde chaque jour ; nous vous conseillons de la copier aussi sur une clé USB.</p></details><details><summary>Et si je change d'ordinateur ?</summary><p>Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites.</p></details><details><summary>Qui installe et forme mes équipes ?</summary><p>TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes.</p></details><details><summary>Travaillez-vous au Nigeria et ailleurs ?</summary><p>Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest.</p></details></div>
+  <div class="faq"><details><summary>Qu'est-ce que TSARI ?</summary><p>Une gamme de 6 logiciels : 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE) et TSARI SANA'A pour le commerce et les entreprises. Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports.</p></details><details><summary>Faut-il Internet ?</summary><p>Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour.</p></details><details><summary>Sur quels appareils ?</summary><p>Sur un ordinateur Windows ou Mac.</p></details><details><summary>En quelles langues ?</summary><p>Français, anglais et haoussa. Chaque utilisateur choisit sa langue.</p></details><details><summary>Combien ça coûte ?</summary><p>Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement.</p></details><details><summary>Puis-je essayer avant d'acheter ?</summary><p>Oui : Un mois d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible.</p></details><details><summary>Où sont mes données ?</summary><p>Sur votre ordinateur, pas sur Internet. Le logiciel sauvegarde vos données toutes les 5 minutes et les copie automatiquement sur une clé USB ou dans Google Drive, OneDrive ou iCloud : en cas de vol ou d'incendie, rien n'est perdu.</p></details><details><summary>Et si je change d'ordinateur ?</summary><p>Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites.</p></details><details><summary>Qui installe et forme mes équipes ?</summary><p>TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes.</p></details><details><summary>Travaillez-vous au Nigeria et ailleurs ?</summary><p>Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest.</p></details></div>
 </div></section>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce que TSARI ?","acceptedAnswer":{"@type":"Answer","text":"Une gamme de 6 logiciels : 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE) et TSARI SANA'A pour le commerce et les entreprises. Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports."}},{"@type":"Question","name":"Faut-il Internet ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour."}},{"@type":"Question","name":"Sur quels appareils ?","acceptedAnswer":{"@type":"Answer","text":"Sur un ordinateur Windows ou Mac."}},{"@type":"Question","name":"En quelles langues ?","acceptedAnswer":{"@type":"Answer","text":"Français, anglais et haoussa. Chaque utilisateur choisit sa langue."}},{"@type":"Question","name":"Combien ça coûte ?","acceptedAnswer":{"@type":"Answer","text":"Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement."}},{"@type":"Question","name":"Puis-je essayer avant d'acheter ?","acceptedAnswer":{"@type":"Answer","text":"Oui : 14 jours d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible."}},{"@type":"Question","name":"Où sont mes données ?","acceptedAnswer":{"@type":"Answer","text":"Sur votre ordinateur, pas sur Internet. Le logiciel fait une sauvegarde chaque jour ; nous vous conseillons de la copier aussi sur une clé USB."}},{"@type":"Question","name":"Et si je change d'ordinateur ?","acceptedAnswer":{"@type":"Answer","text":"Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites."}},{"@type":"Question","name":"Qui installe et forme mes équipes ?","acceptedAnswer":{"@type":"Answer","text":"TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes."}},{"@type":"Question","name":"Travaillez-vous au Nigeria et ailleurs ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce que TSARI ?","acceptedAnswer":{"@type":"Answer","text":"Une gamme de 6 logiciels : 5 logiciels de gestion agro-pastorale (TSARI GWANI, AGRICULTURE, ÉLEVAGE, AQUACULTURE, MARAÎCHAGE) et TSARI SANA'A pour le commerce et les entreprises. Ils servent à enregistrer les membres, les champs, les animaux, les bassins, les récoltes, les stocks, les ventes et l'argent, puis à sortir les chiffres et les rapports."}},{"@type":"Question","name":"Faut-il Internet ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les logiciels fonctionnent entièrement sans Internet. Internet sert seulement, quand il est disponible, à recevoir les mises à jour."}},{"@type":"Question","name":"Sur quels appareils ?","acceptedAnswer":{"@type":"Answer","text":"Sur un ordinateur Windows ou Mac."}},{"@type":"Question","name":"En quelles langues ?","acceptedAnswer":{"@type":"Answer","text":"Français, anglais et haoussa. Chaque utilisateur choisit sa langue."}},{"@type":"Question","name":"Combien ça coûte ?","acceptedAnswer":{"@type":"Answer","text":"Le prix dépend du logiciel, de l'édition, du nombre d'ordinateurs et de la formation. Il est donné sur devis, gratuit et sans engagement, sous 48 heures. La licence se paie une seule fois : pas d'abonnement."}},{"@type":"Question","name":"Puis-je essayer avant d'acheter ?","acceptedAnswer":{"@type":"Answer","text":"Oui : Un mois d'essai gratuit en téléchargeant le logiciel. Pour les structures pilotes, une période de test plus longue est possible."}},{"@type":"Question","name":"Où sont mes données ?","acceptedAnswer":{"@type":"Answer","text":"Sur votre ordinateur, pas sur Internet. Le logiciel sauvegarde vos données toutes les 5 minutes et les copie automatiquement sur une clé USB ou dans Google Drive, OneDrive ou iCloud : en cas de vol ou d'incendie, rien n'est perdu."}},{"@type":"Question","name":"Et si je change d'ordinateur ?","acceptedAnswer":{"@type":"Answer","text":"Vos données se transfèrent avec la sauvegarde. Une nouvelle licence est établie pour le nouvel ordinateur, à conditions réduites."}},{"@type":"Question","name":"Qui installe et forme mes équipes ?","acceptedAnswer":{"@type":"Answer","text":"TSARI ou l'un de nos revendeurs, sur place. Pour les 10 structures pilotes, l'installation et la formation sont offertes."}},{"@type":"Question","name":"Travaillez-vous au Nigeria et ailleurs ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les logiciels sont en anglais et en haoussa, et nous développons un réseau de revendeurs au Nigeria et en Afrique de l'Ouest."}}]}</script>
 
 <section class="bloc fondCreme" id="revendeurs"><div class="conteneur revendeurs">
   <div><span class="surtitre">Devenir revendeur</span><h2>Vendez TSARI dans votre région</h2><p>Informaticiens, conseillers agricoles, vétérinaires, boutiques, jeunes diplômés : rejoignez le réseau TSARI au Niger, au Nigeria et en Afrique de l'Ouest.</p>
@@ -537,7 +1329,7 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 
 <section class="bloc vertT"><div class="conteneur">
   <div class="entete"><span class="surtitre">Comment ça marche</span><h2>De l'essai à la licence</h2></div>
-  <div class="pas"><div><b>Téléchargez</b><span>Depuis notre page officielle, pour Windows ou Mac.</span></div><div><b>Essayez 14 jours</b><span>Gratuitement, avec vos vraies données.</span></div><div><b>Envoyez votre code</b><span>Le code de votre ordinateur, affiché par le logiciel.</span></div><div><b>Recevez votre licence</b><span>Importez-la : c'est activé pour toujours.</span></div></div>
+  <div class="pas"><div><b>Téléchargez</b><span>Depuis notre page officielle, pour Windows ou Mac.</span></div><div><b>Essayez 1 mois</b><span>Gratuitement, avec vos vraies données.</span></div><div><b>Envoyez votre code</b><span>Le code de votre ordinateur, affiché par le logiciel.</span></div><div><b>Recevez votre licence</b><span>Importez-la : c'est activé pour toujours.</span></div></div>
   <div class="actions" style="margin-top:40px"><a class="btn vert" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Télécharger et essayer</a></div>
 </div></section>
 <section class="bloc contact" id="contact"><div class="conteneur grille">

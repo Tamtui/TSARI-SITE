@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manhajojin kwamfuta na TSARI · Gudanar da ƙungiyoyi da gonaki, ba tare da intanet ba</title>
-<meta name="description" content="Manhajojin gudanarwa domin ƙungiyoyin haɗin gwiwa, gonaki, ƙungiyoyi masu zaman kansu da ayyukan raya ƙasa: mambobi, girbi, rumbuna, tallace-tallace, kuɗaɗe, rahotanni. Windows da Mac, ba tare da intanet ba, lasisi na sau ɗaya. Gwaji kyauta na kwana 14.">
+<title>TSARI · Manhajar sarrafa noma da kiwo: noma, kiwon dabbobi, kiwon kifi, noman lambu</title>
+<meta name="description" content="Ku sarrafa dukan noma, kiwo da kiwon kifinku a manhaja ɗaya, ko babu intanet. Domin manoma, gonakin iyali, ƙungiyoyi, kamfanoni, ayyuka, NGO da cibiyoyi. Windows da Mac, ana biya sau ɗaya. Gwaji kyauta na wata ɗaya.">
 <link rel="alternate" hreflang="fr" href="../index.html">
 <link rel="alternate" hreflang="en" href="../en/index.html">
 <link rel="alternate" hreflang="ha" href="../ha/index.html">
-<meta property="og:title" content="Manhajojin kwamfuta na TSARI · Gudanar da ƙungiyoyi da gonaki, ba tare da intanet ba">
-<meta property="og:description" content="Manhajojin gudanarwa domin ƙungiyoyin haɗin gwiwa, gonaki, ƙungiyoyi masu zaman kansu da ayyukan raya ƙasa: mambobi, girbi, rumbuna, tallace-tallace, kuɗaɗe, rahotanni. Windows da Mac, ba tare da intanet ba, lasisi na sau ɗaya. Gwaji kyauta na kwana 14.">
+<meta property="og:title" content="TSARI · Manhajar sarrafa noma da kiwo: noma, kiwon dabbobi, kiwon kifi, noman lambu">
+<meta property="og:description" content="Ku sarrafa dukan noma, kiwo da kiwon kifinku a manhaja ɗaya, ko babu intanet. Domin manoma, gonakin iyali, ƙungiyoyi, kamfanoni, ayyuka, NGO da cibiyoyi. Windows da Mac, ana biya sau ɗaya. Gwaji kyauta na wata ɗaya.">
 <meta property="og:image" content="https://gwanitsari.com/assets/og-tsari.png">
 <link rel="canonical" href="https://gwanitsari.com/ha/">
 <meta name="theme-color" content="#0a4528">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 
 /* Démo animée (en-tête) */
@@ -377,6 +377,75 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 }
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c5e464d4-0178-4b07-b062-bbfcd5ac9f43"></script>
+<style>
+/* ===== Refonte décembre 2026 : modèle « cartes empilées » ===== */
+:root { --fond:#f4f2ec; --encre:#14241b; }
+body { background:var(--fond); }
+h1, h2, h3, .h1 { font-family:"Plus Jakarta Sans", Inter, sans-serif !important; letter-spacing:-.025em; }
+h2 { font-weight:800 !important; }
+h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
+.heroN { padding:72px 0 40px; text-align:center; }
+.heroN .surtitre { justify-content:center; }
+.heroN h1 { font-size:clamp(44px,7.4vw,96px); line-height:.98; font-weight:800; margin:18px auto 22px; max-width:15ch; color:var(--encre); }
+.heroN .chapeau { max-width:720px; margin:0 auto; font-size:clamp(17px,1.6vw,20px); color:#4b574f; }
+.heroN .actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:30px; }
+.heroN .actions .btn { margin-top:0; }
+.pastilles { display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:center; margin-top:26px; font-size:14px; font-weight:600; color:#3d4a42; }
+.pastilles span { display:inline-flex; align-items:center; gap:7px; } .pastilles svg { color:var(--vert); }
+.heroVisuel { max-width:1040px; margin:46px auto 0; padding:0 24px; text-align:left; }
+.blocN { padding:96px 0; } .blocN .entete { margin-bottom:48px; }
+.pile { display:flex; flex-direction:column; gap:28px; padding-bottom:24px; }
+.carteP { position:sticky; top:calc(96px + var(--i) * 18px); min-height:500px; border-radius:32px; display:grid; grid-template-columns:1fr 1.2fr; gap:44px; align-items:center; padding:52px; box-shadow:0 20px 60px #2020201a, 0 2px 0 #ffffff80 inset; overflow:hidden; text-decoration:none; color:inherit; }
+.carteP .cpNum { font-size:12.5px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; display:inline-flex; align-items:center; gap:10px; }
+.carteP .cpNum svg { width:30px; height:30px; padding:6px; border-radius:10px; background:#ffffff26; }
+.carteP h3 { font-size:clamp(30px,3.4vw,46px); font-weight:800; margin:16px 0 12px; line-height:1.02; }
+.carteP p { margin:0 0 18px; font-size:16px; opacity:.88; }
+.carteP ul { list-style:none; margin:0 0 24px; padding:0; display:grid; gap:9px; font-weight:600; font-size:15px; }
+.carteP li { display:flex; gap:10px; align-items:flex-start; } .carteP li svg { flex:none; margin-top:2px; }
+.carteP .cpLien { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:15px; }
+.carteP .cpLien span { width:38px; height:38px; border-radius:50%; display:grid; place-items:center; border:1.5px solid currentColor; transition:transform .2s; }
+.carteP:hover .cpLien span { transform:translateX(4px); }
+.carteP img { width:100%; height:auto; display:block; border-radius:18px; box-shadow:0 24px 50px #0000002e; border:1px solid #00000014; }
+.carteP.sombre { background:#0d4a2c; color:#fff; } .carteP.sombre .cpNum { color:#9fe0b6; }
+.carteP.orange { background:#f6e3c8; color:#3b2408; } .carteP.orange .cpNum { color:#b8620a; } .carteP.orange .cpNum svg { background:#d97c10; color:#fff; }
+.carteP.sable { background:#fff; color:#2e1c15; } .carteP.sable .cpNum { color:#6b4331; } .carteP.sable .cpNum svg { background:#6b4331; color:#fff; }
+.carteP.bleu { background:#155e86; color:#fff; } .carteP.bleu .cpNum { color:#bfe3f7; }
+.carteP.sanaa { background:radial-gradient(circle at 92% 10%, #fb8d1a40 0 170px, transparent 171px), linear-gradient(140deg,#0b2f4f,#0180cb); color:#fff; } .carteP.sanaa .cpNum { color:#ffc27a; } .carteP.sanaa .cpNum svg { background:#fb8d1a; color:#fff; }
+.saVisuel { background:#ffffff14; border:1px solid #ffffff2e; border-radius:22px; padding:30px; display:grid; gap:18px; }
+.saPuces { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.saPuces span { display:flex; gap:10px; align-items:center; background:#fff; color:#0b2f4f; font-weight:700; font-size:15px; padding:14px 16px; border-radius:14px; }
+.saPuces svg { color:#fb8d1a; flex:none; }
+.saVisuel small { font-weight:700; letter-spacing:.08em; color:#ffc27a; text-transform:uppercase; font-size:12.5px; }
+.carteP.vertclair { background:#d9ecd6; color:#0d3b22; } .carteP.vertclair .cpNum { color:#0d6538; } .carteP.vertclair .cpNum svg { background:#0d6538; color:#fff; }
+.profils { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.profil { background:#fff; border-radius:24px; padding:26px; display:flex; flex-direction:column; gap:8px; box-shadow:0 10px 30px #2020200d; }
+.profil svg { color:var(--vert); width:34px; height:34px; } .profil b { font-size:18px; color:var(--encre); } .profil span { color:#5b665f; font-size:15px; }
+.editionsN { margin-top:28px; background:#fff; border-radius:28px; padding:30px; box-shadow:0 10px 30px #2020200d; }
+.editionsN h3 { margin:0 0 18px; font-size:20px; }
+.echelleEd { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+.echelleEd div { border-radius:16px; padding:16px 14px; background:var(--vertC); }
+.echelleEd div:nth-child(n) b { display:block; font-size:14px; letter-spacing:.06em; color:var(--vertF); } .echelleEd small { display:block; color:#4b574f; font-size:13.5px; margin-top:4px; line-height:1.35; }
+.echelleEd div:nth-child(2) { background:#cfe7d6; } .echelleEd div:nth-child(3) { background:#a9d4b6; } .echelleEd div:nth-child(4) { background:#2f8a55; } .echelleEd div:nth-child(5) { background:#0d4a2c; }
+.echelleEd div:nth-child(4) b, .echelleEd div:nth-child(5) b, .echelleEd div:nth-child(4) small, .echelleEd div:nth-child(5) small { color:#fff; }
+.editionsN p { margin:16px 0 0; color:#4b574f; font-size:14.5px; }
+.pourquoiG { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.pq { background:#fff; border-radius:24px; padding:28px; min-height:210px; display:flex; flex-direction:column; gap:10px; box-shadow:0 10px 30px #2020200d; }
+.pq svg { width:34px; height:34px; color:var(--vert); } .pq b { font-size:19px; color:var(--encre); } .pq span { color:#5b665f; font-size:15px; }
+.pq.fort { background:#0d4a2c; } .pq.fort b, .pq.fort span { color:#fff; } .pq.fort svg { color:#9fe0b6; }
+@media (max-width:900px) {
+  .carteP { grid-template-columns:1fr; padding:26px 22px; gap:16px; min-height:0; top:calc(80px + var(--i) * 10px); border-radius:26px; }
+  .carteP ul { display:none; }
+  .saVisuel { padding:16px; } .saPuces span { font-size:13px; padding:10px 12px; }
+  .carteP h3 { margin:10px 0 8px; }
+  .carteP p { margin-bottom:12px; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+  .carteP img { max-height:min(220px, 28svh); object-fit:cover; object-position:top left; }
+  .heroN .surtitre::before { display:none; }
+  .profils, .pourquoiG { grid-template-columns:1fr 1fr; }
+  .echelleEd { grid-template-columns:1fr; }
+}
+@media (max-height:620px) { .carteP { position:relative; top:auto; margin-bottom:16px; } }
+@media (max-width:560px) { .profils, .pourquoiG { grid-template-columns:1fr; } .heroN { padding-top:48px; } .carteP p { font-size:15px; } }
+</style>
 </head>
 <body class="">
 <div class="tricolore"></div>
@@ -395,14 +464,66 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 </div></header>
 <main>
 
-<section class="heros"><div class="conteneur grille">
-  <div>
-    <span class="surtitre">TSARI · Tsari a gona, haske a lissafi.</span>
-    <h1><span>Ku tsara da kyau.</span><span class="v">Ku samar da yawa.</span><span class="c">Ku sami riba.</span></h1>
-    <p class="chapeau"><b>Ko babu intanet.</b> Domin ƙungiyoyin haɗin gwiwa, gonaki, ƙungiyoyi masu zaman kansu, ayyukan raya ƙasa da ma'aikatun fasaha: a rubuta komai, a bibiyi komai, a ƙirga komai, a kwamfuta, ko babu intanet.</p>
-    <div class="actions"><a class="btn sombre" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="telechargement-site"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Gwada kyauta</a><a class="btn ligne" href="#demo">Nuni kyauta</a></div>
+<section class="heroN"><div class="conteneur" style="display:block;height:auto">
+  <span class="surtitre">Manhajar sarrafa noma da kiwo</span>
+  <h1>Ku sarrafa dukan <em>noma da kiwonku</em></h1>
+  <p class="chapeau">Noma, kiwon dabbobi, kiwon kifi da noman lambu a manhaja ɗaya. <b>Mutum ɗaya ko dubu, gona ɗaya ko ɗari: TSARI yana dacewa da ku</b>, ko babu intanet.</p>
+  <div class="actions"><a class="btn vert" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="telechargement-site">Gwada kyauta na wata ɗaya</a><a class="btn ligne" href="#demo" data-umami-event="demo-hero">Nemi nuni</a></div>
+  <div class="pastilles"><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Ba tare da intanet ba</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Français · English · Hausa</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Ajiya kowane minti 5</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Ana biya sau ɗaya</span></div>
   </div>
-  <div class="visuel"><div class="demoAnim" data-demo>
+  <div class="heroVisuel"><div class="demoAnim" data-demo>
   <div class="dmOnglets" role="tablist"><button role="tab" data-i="0" class="actif" aria-selected="true">Kiwo</button><button role="tab" data-i="1">Noma</button><button role="tab" data-i="2">Kiwon kifi</button></div>
   <div class="dmFenetre"><div class="dmBarre"><i></i><i></i><i></i><span>TSARI GWANI</span></div>
     <img src="../assets/ecrans/tableau-de-bord.jpg" alt="TSARI GWANI" width="1280" height="800">
@@ -414,43 +535,714 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
   const voir = n => { i = n; o.forEach((b, k) => { b.classList.toggle("actif", k === n); b.setAttribute("aria-selected", k === n); }); s.forEach((x, k) => { x.classList.remove("actif"); if (k === n) { void x.offsetWidth; x.classList.add("actif"); } }); };
   const suite = () => { clearInterval(t); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) t = setInterval(() => voir((i + 1) % s.length), 7000); };
   o.forEach((b, k) => b.addEventListener("click", () => { voir(k); suite(); })); suite(); })();</script></div>
+</section>
+
+<section class="bandeChiffres"><div class="conteneur"><div class="chiffresGrille"><div><b>5</b><span>manhajoji, daga gona zuwa tafki</span></div><div><b>3</b><span>harsuna: Faransanci, Turanci, Hausa</span></div><div><b>12</b><span>ƙasashe a Yammaci da Tsakiyar Afirka</span></div><div><b>0</b><span>intanet ba dole ba ne</span></div><div><b>Wata 1</b><span>na gwaji kyauta</span></div></div></div></section>
+
+<section class="blocN" id="gamme"><div class="conteneur" style="display:block;height:auto">
+  <div class="entete centre"><span class="surtitre">Manhajojinmu</span><h2>Kowane fanni, <em>da kayan aikinsa na TSARI</em></h2><p>Manhaja ɗaya don komai, ko manhaja ɗaya ga kowane fanni: tushe ɗaya, al'ada ɗaya.</p></div>
+  <div class="pile">
+  <a class="carteP sombre" style="--i:0" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="gwani">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+  <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+  <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+</svg>01 · Dukan ayyukanku</span><h3>TSARI GWANI</h3><p>Dukan ayyukanku a manhaja ɗaya: tushe ɗaya (manoma, rumbuna, tallace-tallace, kuɗaɗe), alaƙar da ke tsakanin ayyuka (taki na ciyar da gona, ruwan tafki na ban ruwan gonaki…) da sakamakon kowane aiki.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Noma, kiwon dabbobi, kiwon kifi da lambu</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Alaƙa tsakanin ayyuka da ribar kowane fanni</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Duban ƙasa baki ɗaya ga manyan ƙungiyoyi</span></li></ul>
+      <span class="cpLien">Gwada kyauta <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="../assets/ecrans/produit-gwani.jpg" alt="TSARI GWANI" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP orange" style="--i:1" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="agriculture">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 22 16 8" />
+  <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" />
+  <path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" />
+  <path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" />
+  <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z" />
+  <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />
+  <path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />
+  <path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />
+</svg>02 · Noma</span><h3>TSARI AGRICULTURE</h3><p>Manoma, gonaki, filaye da wurinsu a taswira, amfanin gona a kowace damina, girbi, kayan noma, rumbuna, tallace-tallace da kuɗaɗe.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Damina da yawan amfani a kowace hekta</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Taswirar gonaki</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Kayan noma, rumbuna da tallace-tallace</span></li></ul>
+      <span class="cpLien">Gwada kyauta <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="../assets/ecrans/produit-agriculture.jpg" alt="TSARI AGRICULTURE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP sable" style="--i:2" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="elevage">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12.5" cy="8.5" r="2.5" />
+  <path d="M12.5 2a6.5 6.5 0 0 0-6.22 4.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3A6.5 6.5 0 0 0 12.5 2Z" />
+  <path d="m18.5 6 2.19 4.5a6.48 6.48 0 0 1 .31 2 6.49 6.49 0 0 1-2.6 5.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5" />
+</svg>03 · Kiwon dabbobi</span><h3>TSARI ÉLEVAGE</h3><p>Makiyaya, garken dabbobi, lafiya da allurar rigakafi, haihuwa, auna nauyi, ciyarwa, wuraren kiwo da amfani.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Takardar kowace dabba da asalinta</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Allurai, magani da tunatarwa</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Haihuwa, auna nauyi da ciyarwa</span></li></ul>
+      <span class="cpLien">Gwada kyauta <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="../assets/ecrans/produit-elevage.jpg" alt="TSARI ÉLEVAGE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP bleu" style="--i:3" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="aquaculture">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" />
+  <path d="M18 12v.5" />
+  <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" />
+  <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" />
+  <path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" />
+  <path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" />
+</svg>04 · Kiwon kifi</span><h3>TSARI AQUACULTURE</h3><p>Tafkuna da keji, rukunin kifi, ingancin ruwa, ƙyanƙyasa, girma, ciyarwa da girbi.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Rukunin kifi, tafkuna da keji</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Ingancin ruwa da ƙyanƙyasa</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Girma, abinci da girbi</span></li></ul>
+      <span class="cpLien">Gwada kyauta <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="../assets/ecrans/produit-aquaculture.jpg" alt="TSARI AQUACULTURE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP vertclair" style="--i:4" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="carte-produit" data-umami-event-produit="maraichage">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 20h10" />
+  <path d="M10 20c5.5-2.5.8-6.4 3-10" />
+  <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" />
+  <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
+</svg>05 · Noman lambu</span><h3>TSARI MARAÎCHAGE</h3><p>Filaye da kunyoyi, iri da wurin renon shuka, kariya, ban ruwa, taki da girbi a jere.</p>
+      <ul><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Kunyoyi, renon shuka da iri</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Ban ruwa da taki</span></li><li><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg><span>Girbi a jere</span></li></ul>
+      <span class="cpLien">Gwada kyauta <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <img src="../assets/ecrans/produit-maraichage.jpg" alt="TSARI MARAÎCHAGE" loading="lazy" width="1360" height="850">
+  </a>
+<a class="carteP sanaa" id="sanaa" style="--i:5" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="sanaa-telecharger" data-umami-event-langue="ha">
+    <div><span class="cpNum"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7" />
+  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+  <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4" />
+  <path d="M2 7h20" />
+  <path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7" />
+</svg>06 · Sabo · Kasuwanci da kamfanoni</span><h3>TSARI SANA'A</h3><p>Manhajar kafawa da gudanar da kasuwancinku: shago, ciniki, bita ko ƙaramin kamfani. Sayarwa da akwatin kuɗi, kayayyaki, abokan ciniki da masu kawo kaya, takardun kuɗi, kashe-kashe da lissafi, rahotanni. Tare da manhajar Android mai sauƙi don sayarwa da rubutu daga waya.</p>
+      <span class="cpLien">Sauke <span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg></span></span></div>
+    <div class="saVisuel"><div class="saPuces"><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Sayarwa</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Kayayyaki</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Abokan ciniki</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Takardun kuɗi</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Lissafi</span><span><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.4"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>Manhajar Android</span></div><small>Windows · Mac · Android</small></div>
+  </a>
+  </div>
 </div></section>
 
-<section class="bandeChiffres"><div class="conteneur"><div class="chiffresGrille"><div><b>5</b><span>manhajoji, daga gona zuwa tafki</span></div><div><b>3</b><span>harsuna: Faransanci, Turanci, Hausa</span></div><div><b>12</b><span>ƙasashe a Yammaci da Tsakiyar Afirka</span></div><div><b>0</b><span>intanet ba dole ba ne</span></div><div><b>Kwana 14</b><span>na gwaji kyauta</span></div></div></div></section>
-
-<section class="bloc vertT" id="gamme"><div class="conteneur">
-  <div class="vedette">
-    <div><span class="surtitre">Sabo</span><h3>TSARI GWANI</h3><p>Dukan ayyukanku a manhaja ɗaya: tushe ɗaya (manoma, rumbuna, tallace-tallace, kuɗaɗe), alaƙar da ke tsakanin ayyuka (taki na ciyar da gona, ruwan tafki na ban ruwan lambu…) da sakamakon kowane aiki.</p>
-      <div class="etiquettes"><span>Noma</span><span>Kiwon dabbobi</span><span>Kiwon kifi</span><span>Lambu</span></div></div>
-    <div class="prix"><small>Farashi</small><b>Bisa ƙiyasi</b><small>Daidai da ƙungiyarku</small></div>
-  </div>
-  <div class="logiciels"><div class="logiciel" style="--c:#2f7d32"><span class="act">Noma</span><h4>TSARI AGRICULTURE</h4><p>Manoma, gonaki, filaye da wurinsu a taswira, amfanin gona a kowace damina, girbi, kayan noma, rumbuna, tallace-tallace da kuɗaɗe.</p></div><div class="logiciel" style="--c:#8a5a14"><span class="act">Kiwon dabbobi</span><h4>TSARI ÉLEVAGE</h4><p>Makiyaya, garken dabbobi, lafiya da allurar rigakafi, haihuwa, auna nauyi, ciyarwa, wuraren kiwo da amfani.</p></div><div class="logiciel" style="--c:#1f6fa8"><span class="act">Kiwon kifi</span><h4>TSARI AQUACULTURE</h4><p>Tafkuna da keji, rukunin kifi, ingancin ruwa, ƙyanƙyasa, girma, ciyarwa da girbi.</p></div><div class="logiciel" style="--c:#c2561b"><span class="act">Lambu</span><h4>TSARI MARAÎCHAGE</h4><p>Filaye da kunyoyi, iri da wurin renon shuka, kariya, ban ruwa, taki da girbi a jere.</p></div></div>
-<div class="vedette sanaa" id="sanaa">
-    <div><span class="surtitre">Sabo · Kasuwanci da kamfanoni</span><h3>TSARI SANA'A</h3><p>Manhajar kafawa da gudanar da kasuwancinku: shago, ciniki, bita ko ƙaramin kamfani. Sayarwa da akwatin kuɗi, kayayyaki, abokan ciniki da masu kawo kaya, takardun kuɗi, kashe-kashe da lissafi, rahotanni. Tare da manhajar Android mai sauƙi don sayarwa da rubutu daga waya.</p>
-      <div class="etiquettes"><span>Sayarwa</span><span>Kayayyaki</span><span>Abokan ciniki</span><span>Takardun kuɗi</span><span>Lissafi</span><span>Manhajar Android</span></div></div>
-    <div class="prix"><small>Farashi</small><b>Bisa ƙiyasi</b><small>Windows · Mac · Android</small><a class="btnSanaa" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/" data-umami-event="sanaa-telecharger" data-umami-event-langue="ha">Sauke</a></div>
-  </div>
-  <div class="atouts"><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="12" y1="20" x2="12.01" y2="20"/><line x1="3" y1="3" x2="21" y2="21"/></svg><span><b>Ba tare da intanet ba</b><span>Komai yana aiki ba tare da haɗi ba.</span></span></div><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M21 2l-9.6 9.6"/><path d="M15.5 7.5l3 3L22 7l-3-3"/></svg><span><b>Lasisi na dindindin</b><span>Ana biya sau ɗaya, naku ne har abada.</span></span></div><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><span><b>Sabuntawa kyauta</b><span>Ana sanya su kai tsaye.</span></span></div><div class="atout"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span><b>Rahotannin PDF</b><span>Shirye domin abokan aikinku.</span></span></div></div>
+<section class="blocN" id="pour-qui"><div class="conteneur" style="display:block;height:auto">
+  <div class="entete centre"><span class="surtitre">Ga wa?</span><h2>Mutum ɗaya ko dubu, <em>gona ɗaya ko ɗari.</em></h2><p>TSARI yana dacewa da girmanku. Kowa yana zaɓar bugunsa gwargwadon girman aikinsa da ƙarfinsa, <b>ba gwargwadon matsayinsa ba</b>: manomi mai gonaki hamsin zai iya ɗaukar bugun ENTERPRISE.</p></div>
+  <div class="profils"><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg><b>Manomi ko makiyayi</b><span>Gonarsa, dabbobinsa, kuɗinsa.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+</svg><b>Gonar iyali</b><span>Kowa ya san abin da ke shiga da fita.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <circle cx="9" cy="7" r="4" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+</svg><b>Ƙungiya da haɗaka</b><span>Mambobi, kawowa, rumbuna da SMS.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 11 11 .9a1 1 0 0 1 .8 1.1l-.665 4.158a1 1 0 0 1-.988.842H20" />
+  <path d="M16 18h-5" />
+  <path d="M18 5a1 1 0 0 0-1 1v5.573" />
+  <path d="M3 4h8.129a1 1 0 0 1 .99.863L13 11.246" />
+  <path d="M4 11V4" />
+  <path d="M7 15h.01" />
+  <path d="M8 10.1V4" />
+  <circle cx="18" cy="18" r="2" />
+  <circle cx="7" cy="15" r="5" />
+</svg><b>Kamfanin noma</b><span>Ma'aikata, kayan aiki, sarrafawa.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+  <path d="m21 3 1 11h-2" />
+  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+  <path d="M3 4h8" />
+</svg><b>Ayyuka da NGO</b><span>Masu cin moriya, alamomi, rahotanni ga masu tallafi.</span></div><div class="profil"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="3" x2="21" y1="22" y2="22" />
+  <line x1="6" x2="6" y1="18" y2="11" />
+  <line x1="10" x2="10" y1="18" y2="11" />
+  <line x1="14" x2="14" y1="18" y2="11" />
+  <line x1="18" x2="18" y1="18" y2="11" />
+  <polygon points="12 2 20 7 4 7" />
+</svg><b>Cibiyoyi</b><span>Bayanan yankuna, duban ƙasa baki ɗaya.</span></div></div>
+  <div class="editionsN"><h3>Bugu biyar, daga mafi sauƙi zuwa mafi cikawa</h3><div class="echelleEd"><div><b>START</b><small>Fara a sauƙaƙe</small></div><div><b>GESTION</b><small>Rumbuna, tallace-tallace, kuɗi, SMS</small></div><div><b>PRODUCTION</b><small>Ma'aikata, kayan aiki, sarrafawa</small></div><div><b>INTELLIGENCE</b><small>Bincike da hasashe</small></div><div><b>ENTERPRISE</b><small>Manyan ƙungiyoyi, duban ƙasa</small></div></div><p>Ana iya hawa zuwa bugu na gaba a kowane lokaci, ba tare da rasa bayanai ba.</p></div>
 </div></section>
 
-<section class="bloc" id="piliers"><div class="conteneur">
-  <div class="entete centre"><span class="surtitre">Matakai 3 · dandali 1</span><h2>Tsara, bibiya, sayarwa.</h2><p>Duk abin da ƙungiya, gona ko aiki ke yi, a wuri ɗaya.</p></div>
-  <div class="piliers">
-    <div class="pilier">
-      <div class="plTexte"><span class="plNum">01</span><span class="plNom">Tsara</span><h3>Dukan manomanku, gonaki, dabbobi da tafkuna a wuri ɗaya.</h3><p>Rajistar membobi, wuraren samarwa da taswirar gonakinku, ko a ƙauye ba tare da sabis ba.</p>
-        <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Rajista ɗaya ga dukan ayyuka</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Taswirar gonaki da wuraren kiwo</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Daidai da ƙasarku: kuɗi, yankuna, lokuta</span></li></ul></div>
-      <div class="plImage"><img src="../assets/ecrans/carte-sig.jpg" alt="Taswirar wuraren ku" loading="lazy" width="1280" height="800"></div>
-    </div>
-    <div class="pilier inverse">
-      <div class="plTexte"><span class="plNum">02</span><span class="plNom">Bibiya</span><h3>Faɗakarwa na gaya muku abin da za ku yi, da lokacin.</h3><p>Alluran rigakafi, magani, abinci, ƙarancin kaya, wa'adi: TSARI yana lissafawa yana tunatar da ku. Babu abin da za a manta.</p>
-        <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Faɗakarwa da wa'adi kai tsaye</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Ana bibiyar lafiya, girma da girbi</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Mai ba da shawara na TSARI: shawarwari daga alkaluman ku</span></li></ul></div>
-      <div class="plImage"><img src="../assets/ecrans/sante-animale.jpg" alt="Bibiyar lafiyar dabbobi" loading="lazy" width="1280" height="800"></div>
-    </div>
-    <div class="pilier">
-      <div class="plTexte"><span class="plNum">03</span><span class="plNom">Sayarwa</span><h3>Kaya, tallace-tallace da rahotanni a shirye ga abokan hulɗa.</h3><p>Kun san abin da ya rage a rumbu, abin da kuka sayar da ribar kowane fanni. Rahoto yana fitowa da danna ɗaya.</p>
-        <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Kaya, tallace-tallace, ƙiyasi da takardun kuɗi</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Riba ga kowane fanni</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Rahotannin PDF da Excel ga masu tallafi</span></li></ul></div>
-      <div class="plImage"><img src="../assets/ecrans/bilan-360.jpg" alt="Riba ga kowane fanni" loading="lazy" width="1280" height="800"></div>
-    </div></div>
+<section class="blocN" id="pourquoi" style="padding-top:24px"><div class="conteneur" style="display:block;height:auto">
+  <div class="entete centre"><span class="surtitre">Alƙawuranmu</span><h2>Me ya sa za ku zaɓi <em>TSARI</em>?</h2></div>
+  <div class="pourquoiG"><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20h.01" />
+  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+  <path d="M5 12.859a10 10 0 0 1 5.17-2.69" />
+  <path d="M19 12.859a10 10 0 0 0-2.007-1.523" />
+  <path d="M2 8.82a15 15 0 0 1 4.177-2.643" />
+  <path d="M22 8.82a15 15 0 0 0-11.288-3.764" />
+  <path d="m2 2 20 20" />
+</svg><b>Ba tare da intanet ba</b><span>A ofis, a ƙauye, a sansani: komai yana aiki ba tare da haɗi ba.</span></div><div class="pq fort"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg><b>Bayananku suna da kariya</b><span>Ajiya kowane minti 5, da kwafi a filasha ko a Google Drive, OneDrive, iCloud. Sata ko gobara: babu abin da zai ɓace.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+  <path d="M21 3v5h-5" />
+  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+  <path d="M8 16H3v5" />
+</svg><b>Sabuntawa ta atomatik</b><span>Sabbin abubuwa suna zuwa da kansu, kyauta.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+  <path d="m9 12 2 2 4-4" />
+</svg><b>Ana biya sau ɗaya</b><span>Lasisi na dindindin, babu biyan wata-wata.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><b>Harsuna uku</b><span>Faransanci, Turanci da Hausa: kowa yana zaɓar nasa.</span></div><div class="pq"><svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+  <path d="M13 8H7" />
+  <path d="M17 12H7" />
+</svg><b>SMS ga mambobi</b><span>Kowane memba yana samun bayaninsa, ko a ƙaramar waya, ba tare da intanet ba.</span></div></div>
 </div></section>
 
 <section class="bloc fondCreme" id="ecrans"><div class="conteneur">
@@ -498,7 +1290,7 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
     <thead><tr><th>Salo</th><th>Domin wa</th></tr></thead>
     <tbody><tr><td><b>START</b></td><td>Fara aiki a sauƙaƙe</td></tr><tr><td><b>GESTION</b></td><td>Gudanarwa ta yau da kullum</td></tr><tr><td><b>PRODUCTION</b></td><td>Bibiyar dukan samarwa</td></tr><tr><td><b>INTELLIGENCE</b></td><td>Nazari da hasashe</td></tr><tr><td><b>ENTERPRISE</b></td><td>Manyan ƙungiyoyi</td></tr></tbody>
   </table></div>
-  <div class="conditions"><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M21 2l-9.6 9.6"/><path d="M15.5 7.5l3 3L22 7l-3-3"/></svg><span>Lasisin dindindin, ana biya sau ɗaya</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><span>Sabuntawa kyauta, babu biyan kuɗi na wata-wata</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span>Gwaji kyauta na kwana 14</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Shigarwa da horo a wurinku, idan kuna so</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/></svg><span>Sharuɗɗa na musamman ga ayyuka, NGO da gwamnati</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg><span>Kwamfutoci da yawa: sharuɗɗa masu sauƙi</span></div></div>
+  <div class="conditions"><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M21 2l-9.6 9.6"/><path d="M15.5 7.5l3 3L22 7l-3-3"/></svg><span>Lasisin dindindin, ana biya sau ɗaya</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg><span>Sabuntawa kyauta, babu biyan kuɗi na wata-wata</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span>Gwaji kyauta na wata ɗaya</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Shigarwa da horo a wurinku, idan kuna so</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/></svg><span>Sharuɗɗa na musamman ga ayyuka, NGO da gwamnati</span></div><div><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg><span>Kwamfutoci da yawa: sharuɗɗa masu sauƙi</span></div></div>
   <div class="actions" style="justify-content:center;margin-top:28px"><a class="btn vert" href="mailto:contact@gwanitsari.com?subject=Neman%20%C6%99iyasin%20farashi%20%E2%80%93%20manhajojin%20TSARI"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Nemi ƙiyasin farashi</a><a class="btn clair" href="tel:+22782465440"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +227 82 46 54 40</a></div>
   <p class="note centre">Ƙiyasin kyauta ne, babu wani alƙawari.</p>
 </div></section>
@@ -525,9 +1317,9 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 
 <section class="bloc" id="faq"><div class="conteneur">
   <div class="entete centre"><span class="surtitre">Tambayoyin da aka fi yi</span><h2>Duk abin da kuke son sani</h2></div>
-  <div class="faq"><details><summary>Mene ne TSARI?</summary><p>Jerin manhajoji 6: 5 na gudanar da noma da kiwo (TSARI GWANI, Noma, Kiwo, Kiwon kifi, Lambu) da TSARI SANA'A na kasuwanci da kamfanoni, da manhajar waya ta shawara. Suna rubuta mambobi, gonaki, dabbobi, tafkuna, girbi, kayayyaki, sayarwa da kuɗi, sannan su fitar da adadi da rahotanni.</p></details><details><summary>Ana buƙatar intanet?</summary><p>A'a. Manhajojin suna aiki gaba ɗaya ba tare da intanet ba. Ana amfani da intanet ne kawai, idan akwai, don karɓar sabuntawa.</p></details><details><summary>A kan wane na'ura?</summary><p>A kan kwamfuta ta Windows ko Mac. Manhajar waya ta TSARI kuma tana aiki a wayar Android.</p></details><details><summary>Da wane harshe?</summary><p>Faransanci, Turanci da Hausa. Kowane mai amfani yana zaɓar harshensa.</p></details><details><summary>Nawa ne farashi?</summary><p>Farashin ya dogara da manhajar, salo, yawan kwamfutoci da horo. Ana bayarwa bisa ƙiyasi, kyauta kuma babu alƙawari, cikin awa 48. Ana biyan lasisi sau ɗaya: babu biyan wata-wata.</p></details><details><summary>Zan iya gwadawa kafin saya?</summary><p>Eh: gwaji kyauta na kwana 14 idan kun sauke manhajar. Ƙungiyoyin gwaji na iya samun lokacin gwaji mafi tsawo.</p></details><details><summary>Ina bayanaina suke?</summary><p>A kwamfutarku, ba a intanet ba. Manhajar tana yin ajiya kowace rana; muna ba da shawarar ku kwafa ta a filasha (USB) ma.</p></details><details><summary>Idan na canza kwamfuta fa?</summary><p>Bayananku suna tafiya tare da ajiyar. Ana ba da sabon lasisi don sabuwar kwamfutar bisa sharuɗɗa masu sauƙi.</p></details><details><summary>Wa zai shigar da kuma horar da ma'aikatana?</summary><p>TSARI ko ɗaya daga cikin dillalanmu, a wurinku. Ga ƙungiyoyin gwaji 10, shigarwa da horo kyauta ne.</p></details><details><summary>Kuna aiki a Najeriya da sauran wurare?</summary><p>Eh. Manhajojin suna da Turanci da Hausa, kuma muna gina cibiyar dillalai a Najeriya da Yammacin Afirka.</p></details></div>
+  <div class="faq"><details><summary>Mene ne TSARI?</summary><p>Jerin manhajoji 6: 5 na gudanar da noma da kiwo (TSARI GWANI, Noma, Kiwo, Kiwon kifi, Lambu) da TSARI SANA'A na kasuwanci da kamfanoni, da manhajar waya ta shawara. Suna rubuta mambobi, gonaki, dabbobi, tafkuna, girbi, kayayyaki, sayarwa da kuɗi, sannan su fitar da adadi da rahotanni.</p></details><details><summary>Ana buƙatar intanet?</summary><p>A'a. Manhajojin suna aiki gaba ɗaya ba tare da intanet ba. Ana amfani da intanet ne kawai, idan akwai, don karɓar sabuntawa.</p></details><details><summary>A kan wane na'ura?</summary><p>A kan kwamfuta ta Windows ko Mac. Manhajar waya ta TSARI kuma tana aiki a wayar Android.</p></details><details><summary>Da wane harshe?</summary><p>Faransanci, Turanci da Hausa. Kowane mai amfani yana zaɓar harshensa.</p></details><details><summary>Nawa ne farashi?</summary><p>Farashin ya dogara da manhajar, salo, yawan kwamfutoci da horo. Ana bayarwa bisa ƙiyasi, kyauta kuma babu alƙawari, cikin awa 48. Ana biyan lasisi sau ɗaya: babu biyan wata-wata.</p></details><details><summary>Zan iya gwadawa kafin saya?</summary><p>Eh: gwaji kyauta na wata ɗaya idan kun sauke manhajar. Ƙungiyoyin gwaji na iya samun lokacin gwaji mafi tsawo.</p></details><details><summary>Ina bayanaina suke?</summary><p>A kwamfutarku, ba a intanet ba. Manhajar tana yin ajiya kowace rana; muna ba da shawarar ku kwafa ta a filasha (USB) ma.</p></details><details><summary>Idan na canza kwamfuta fa?</summary><p>Bayananku suna tafiya tare da ajiyar. Ana ba da sabon lasisi don sabuwar kwamfutar bisa sharuɗɗa masu sauƙi.</p></details><details><summary>Wa zai shigar da kuma horar da ma'aikatana?</summary><p>TSARI ko ɗaya daga cikin dillalanmu, a wurinku. Ga ƙungiyoyin gwaji 10, shigarwa da horo kyauta ne.</p></details><details><summary>Kuna aiki a Najeriya da sauran wurare?</summary><p>Eh. Manhajojin suna da Turanci da Hausa, kuma muna gina cibiyar dillalai a Najeriya da Yammacin Afirka.</p></details></div>
 </div></section>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mene ne TSARI?","acceptedAnswer":{"@type":"Answer","text":"Jerin manhajoji 6: 5 na gudanar da noma da kiwo (TSARI GWANI, Noma, Kiwo, Kiwon kifi, Lambu) da TSARI SANA'A na kasuwanci da kamfanoni, da manhajar waya ta shawara. Suna rubuta mambobi, gonaki, dabbobi, tafkuna, girbi, kayayyaki, sayarwa da kuɗi, sannan su fitar da adadi da rahotanni."}},{"@type":"Question","name":"Ana buƙatar intanet?","acceptedAnswer":{"@type":"Answer","text":"A'a. Manhajojin suna aiki gaba ɗaya ba tare da intanet ba. Ana amfani da intanet ne kawai, idan akwai, don karɓar sabuntawa."}},{"@type":"Question","name":"A kan wane na'ura?","acceptedAnswer":{"@type":"Answer","text":"A kan kwamfuta ta Windows ko Mac. Manhajar waya ta TSARI kuma tana aiki a wayar Android."}},{"@type":"Question","name":"Da wane harshe?","acceptedAnswer":{"@type":"Answer","text":"Faransanci, Turanci da Hausa. Kowane mai amfani yana zaɓar harshensa."}},{"@type":"Question","name":"Nawa ne farashi?","acceptedAnswer":{"@type":"Answer","text":"Farashin ya dogara da manhajar, salo, yawan kwamfutoci da horo. Ana bayarwa bisa ƙiyasi, kyauta kuma babu alƙawari, cikin awa 48. Ana biyan lasisi sau ɗaya: babu biyan wata-wata."}},{"@type":"Question","name":"Zan iya gwadawa kafin saya?","acceptedAnswer":{"@type":"Answer","text":"Eh: gwaji kyauta na kwana 14 idan kun sauke manhajar. Ƙungiyoyin gwaji na iya samun lokacin gwaji mafi tsawo."}},{"@type":"Question","name":"Ina bayanaina suke?","acceptedAnswer":{"@type":"Answer","text":"A kwamfutarku, ba a intanet ba. Manhajar tana yin ajiya kowace rana; muna ba da shawarar ku kwafa ta a filasha (USB) ma."}},{"@type":"Question","name":"Idan na canza kwamfuta fa?","acceptedAnswer":{"@type":"Answer","text":"Bayananku suna tafiya tare da ajiyar. Ana ba da sabon lasisi don sabuwar kwamfutar bisa sharuɗɗa masu sauƙi."}},{"@type":"Question","name":"Wa zai shigar da kuma horar da ma'aikatana?","acceptedAnswer":{"@type":"Answer","text":"TSARI ko ɗaya daga cikin dillalanmu, a wurinku. Ga ƙungiyoyin gwaji 10, shigarwa da horo kyauta ne."}},{"@type":"Question","name":"Kuna aiki a Najeriya da sauran wurare?","acceptedAnswer":{"@type":"Answer","text":"Eh. Manhajojin suna da Turanci da Hausa, kuma muna gina cibiyar dillalai a Najeriya da Yammacin Afirka."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mene ne TSARI?","acceptedAnswer":{"@type":"Answer","text":"Jerin manhajoji 6: 5 na gudanar da noma da kiwo (TSARI GWANI, Noma, Kiwo, Kiwon kifi, Lambu) da TSARI SANA'A na kasuwanci da kamfanoni, da manhajar waya ta shawara. Suna rubuta mambobi, gonaki, dabbobi, tafkuna, girbi, kayayyaki, sayarwa da kuɗi, sannan su fitar da adadi da rahotanni."}},{"@type":"Question","name":"Ana buƙatar intanet?","acceptedAnswer":{"@type":"Answer","text":"A'a. Manhajojin suna aiki gaba ɗaya ba tare da intanet ba. Ana amfani da intanet ne kawai, idan akwai, don karɓar sabuntawa."}},{"@type":"Question","name":"A kan wane na'ura?","acceptedAnswer":{"@type":"Answer","text":"A kan kwamfuta ta Windows ko Mac. Manhajar waya ta TSARI kuma tana aiki a wayar Android."}},{"@type":"Question","name":"Da wane harshe?","acceptedAnswer":{"@type":"Answer","text":"Faransanci, Turanci da Hausa. Kowane mai amfani yana zaɓar harshensa."}},{"@type":"Question","name":"Nawa ne farashi?","acceptedAnswer":{"@type":"Answer","text":"Farashin ya dogara da manhajar, salo, yawan kwamfutoci da horo. Ana bayarwa bisa ƙiyasi, kyauta kuma babu alƙawari, cikin awa 48. Ana biyan lasisi sau ɗaya: babu biyan wata-wata."}},{"@type":"Question","name":"Zan iya gwadawa kafin saya?","acceptedAnswer":{"@type":"Answer","text":"Eh: gwaji kyauta na wata ɗaya idan kun sauke manhajar. Ƙungiyoyin gwaji na iya samun lokacin gwaji mafi tsawo."}},{"@type":"Question","name":"Ina bayanaina suke?","acceptedAnswer":{"@type":"Answer","text":"A kwamfutarku, ba a intanet ba. Manhajar tana yin ajiya kowace rana; muna ba da shawarar ku kwafa ta a filasha (USB) ma."}},{"@type":"Question","name":"Idan na canza kwamfuta fa?","acceptedAnswer":{"@type":"Answer","text":"Bayananku suna tafiya tare da ajiyar. Ana ba da sabon lasisi don sabuwar kwamfutar bisa sharuɗɗa masu sauƙi."}},{"@type":"Question","name":"Wa zai shigar da kuma horar da ma'aikatana?","acceptedAnswer":{"@type":"Answer","text":"TSARI ko ɗaya daga cikin dillalanmu, a wurinku. Ga ƙungiyoyin gwaji 10, shigarwa da horo kyauta ne."}},{"@type":"Question","name":"Kuna aiki a Najeriya da sauran wurare?","acceptedAnswer":{"@type":"Answer","text":"Eh. Manhajojin suna da Turanci da Hausa, kuma muna gina cibiyar dillalai a Najeriya da Yammacin Afirka."}}]}</script>
 
 <section class="bloc fondCreme" id="revendeurs"><div class="conteneur revendeurs">
   <div><span class="surtitre">Zama dillali</span><h2>Ku sayar da TSARI a yankinku</h2><p>Masana kwamfuta, masu ba da shawara kan noma, likitocin dabbobi, shaguna, matasa masu digiri: ku shiga cibiyar TSARI a Nijar, Najeriya da Yammacin Afirka.</p>
@@ -537,7 +1329,7 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
 
 <section class="bloc vertT"><div class="conteneur">
   <div class="entete"><span class="surtitre">Yadda yake aiki</span><h2>Daga gwaji zuwa lasisi</h2></div>
-  <div class="pas"><div><b>Ku sauke</b><span>Daga shafinmu na hukuma, domin Windows ko Mac.</span></div><div><b>Ku gwada kwana 14</b><span>Kyauta, da bayananku na gaske.</span></div><div><b>Ku aiko da lambarku</b><span>Lambar kwamfutarku, wadda manhajar ke nunawa.</span></div><div><b>Ku karɓi lasisinku</b><span>Ku shigar da shi: an kunna har abada.</span></div></div>
+  <div class="pas"><div><b>Ku sauke</b><span>Daga shafinmu na hukuma, domin Windows ko Mac.</span></div><div><b>Ku gwada wata ɗaya</b><span>Kyauta, da bayananku na gaske.</span></div><div><b>Ku aiko da lambarku</b><span>Lambar kwamfutarku, wadda manhajar ke nunawa.</span></div><div><b>Ku karɓi lasisinku</b><span>Ku shigar da shi: an kunna har abada.</span></div></div>
   <div class="actions" style="margin-top:40px"><a class="btn vert" href="https://tamtui.github.io/TAMTUI-TELECHARGEMENTS/"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Sauke ku gwada</a></div>
 </div></section>
 <section class="bloc contact" id="contact"><div class="conteneur grille">
