@@ -371,7 +371,19 @@ td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric:tabular-
   .activite { padding:30px 26px; }
   .puce { font-size:13px; padding:10px 12px; } .puce .rond { width:32px; height:32px; }
 }
-</style>
+/* video-pub */
+.vpBloc{padding:70px 0 30px}
+.vpBloc .vpEntete{text-align:center;max-width:760px;margin:0 auto 30px;padding:0 16px}
+.vpBloc h2{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.025em;margin:12px 0 0}
+.vpBloc h2 em{font-style:normal;color:var(--vpAccent)}
+.vpCadre{width:min(1040px,100% - 32px);margin:0 auto;border-radius:24px;overflow:hidden;background:#0b1620;box-shadow:0 30px 70px #0b1f2f40}
+.vpCadre video{display:block;width:100%;height:auto;background:#0b1620}
+.vpCadre .vpV{display:none}
+@media (max-width:700px){
+  .vpCadre{width:min(420px,100% - 32px);border-radius:20px}
+  .vpCadre .vpH{display:none} .vpCadre .vpV{display:block}
+}
+/* /video-pub */</style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c5e464d4-0178-4b07-b062-bbfcd5ac9f43"></script>
 <style>
 /* ===== Refonte décembre 2026 : modèle « cartes empilées » ===== */
@@ -526,6 +538,14 @@ h2 em, .heroN h1 em { font-style:normal; color:var(--vert); }
   o.forEach((b, k) => b.addEventListener("click", () => { voir(k); suite(); })); suite(); })();</script></div>
 </section>
 
+<!-- video-pub -->
+<section class="vpBloc" id="video" style="--vpAccent:#e0861c"><div class="vpEntete"><span class="surtitre">Bidiyo</span><h2>Gano TSARI <em>cikin minti 1</em></h2></div>
+  <div class="vpCadre">
+    <video class="vpH" controls playsinline preload="none" poster="../assets/video/TSARI-affiche-horizontal-HA.jpg" width="1280" height="720"><source src="../assets/video/TSARI-publicite-horizontal-HA.mp4" type="video/mp4"></video>
+    <video class="vpV" controls playsinline preload="none" poster="../assets/video/TSARI-affiche-vertical-HA.jpg" width="720" height="1280"><source src="../assets/video/TSARI-publicite-vertical-HA.mp4" type="video/mp4"></video>
+  </div>
+</section>
+<!-- /video-pub -->
 <section class="bandeChiffres"><div class="conteneur"><div class="chiffresGrille"><div><b>5</b><span>manhajoji, daga gona zuwa tafki</span></div><div><b>3</b><span>harsuna: Faransanci, Turanci, Hausa</span></div><div><b>12</b><span>ƙasashe a Yammaci da Tsakiyar Afirka</span></div><div><b>0</b><span>intanet ba dole ba ne</span></div><div><b>Wata 1</b><span>na gwaji kyauta</span></div></div></div></section>
 
 <section class="blocN" id="gamme"><div class="conteneur" style="display:block;height:auto">
